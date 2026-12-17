@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日焼け止めの必要量・塗り直し目安計算｜スキンケア入門ナビ</title>
+<meta name="description" content="身長・体重と塗る部位、外出時間から、日焼け止め1回分の必要量と塗り直し回数、1本で何日分かの目安をブラウザ内で計算できます。入力内容は送信・保存されません。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://omni-labo.github.io/biyou-navi/uv-amount-calc.html">
+<meta property="og:title" content="日焼け止めの必要量・塗り直し目安計算｜スキンケア入門ナビ">
+<meta property="og:description" content="塗る部位と外出時間から、日焼け止めの必要量と塗り直しの目安を計算できます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/biyou-navi/uv-amount-calc.html">
+<meta property="og:site_name" content="スキンケア入門ナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/8157161/pexels-photo-8157161.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"日焼け止めの必要量・塗り直し目安計算","description":"塗る部位と外出時間から日焼け止めの必要量と塗り直しの目安を計算する無料ツールです。","author":{"@type":"Organization","name":"美容ラボ編集部"},"publisher":{"@type":"Organization","name":"スキンケア入門ナビ"},"mainEntityOfPage":"https://omni-labo.github.io/biyou-navi/uv-amount-calc.html","datePublished":"2026-12-17","dateModified":"2026-12-17"}
+</script>
+<style>
+.tool{background:var(--paper,#fff);border:1px solid #e3ddd2;border-radius:12px;padding:20px;margin:20px 0}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool input[type=number],.tool select{width:100%;max-width:320px;padding:10px;font-size:16px;border:1px solid #bbb;border-radius:8px;box-sizing:border-box}
+.tool .parts label{display:inline-block;font-weight:400;margin:6px 14px 6px 0}
+.tool button{margin-top:18px;padding:12px 28px;font-size:16px;font-weight:700;border:0;border-radius:999px;background:#222;color:#fff;cursor:pointer}
+.result{margin-top:18px;padding:16px;background:#faf6ee;border-radius:10px;line-height:1.9}
+.result strong{font-size:1.25em}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head"><div class="site-head-in">
+<a href="index.html" class="logo">スキンケア入門<span class="accent">ナビ</span><small>SKINCARE NAVI</small></a>
+<nav class="site-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">運営者情報</a></nav>
+</div></header>
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>紫外線対策</span><span class="sep">›</span><span>日焼け止めの必要量計算</span></nav>
+<span class="kicker">紫外線対策・無料ツール</span>
+<h1 class="article-title">日焼け止めの必要量・塗り直し目安計算</h1>
+<p class="lede">「顔にどれくらい塗ればいいの？」「1本で何日もつの？」を、塗る部位と外出時間からざっくり計算します。入力内容はこの端末のブラウザ内だけで処理され、送信・保存はされません。</p>
+<div class="byline"><span class="who">美容ラボ編集部</span><span>公開：2026年12月17日</span></div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+<figure class="photo"><img src="https://images.pexels.com/photos/8157161/pexels-photo-8157161.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="日焼け止めを塗る女性"><figcaption>Photo: Pexels</figcaption></figure>
+
+<div class="prose">
+<section>
+<h2><span class="no">01</span>計算する</h2>
+<div class="tool">
+<label for="height">身長（cm）</label>
+<input type="number" id="height" value="160" min="100" max="220">
+<label for="weight">体重（kg）</label>
+<input type="number" id="weight" value="55" min="30" max="200">
+<label>塗る部位（重なる部位はどちらか一方だけ選んでください）</label>
+<div class="parts">
+<label><input type="checkbox" class="part" value="0.8" checked> 顔</label>
+<label><input type="checkbox" class="part" value="0.4" checked> 首・耳</label>
+<label><input type="checkbox" class="part" value="2.4"> 両腕（半袖から先）</label>
+<label><input type="checkbox" class="part" value="5.0"> 両腕全体</label>
+<label><input type="checkbox" class="part" value="5.0"> 両脚（膝から下）</label>
+<label><input type="checkbox" class="part" value="10.0"> 両脚全体</label>
+<label><input type="checkbox" class="part" value="5.0"> 体の前面</label>
+<label><input type="checkbox" class="part" value="5.0"> 背面</label>
+</div>
+<label for="hours">屋外にいる時間（時間）</label>
+<input type="number" id="hours" value="4" min="0.5" max="14" step="0.5">
+<label for="interval">塗り直しの間隔</label>
+<select id="interval">
+<option value="3">3時間ごと（通常の外出）</option>
+<option value="2" selected>2時間ごと（汗・水・摩擦が多い日）</option>
+</select>
+<label for="capacity">手持ちの日焼け止めの容量（gまたはml）</label>
+<input type="number" id="capacity" value="50" min="5" max="1000">
+<br><button type="button" id="calc">計算する</button>
+<div class="result" id="result" aria-live="polite">部位と時間を選んで「計算する」を押してください。</div>
+</div>
+</section>
+
+<section>
+<h2><span class="no">02</span>数字の根拠</h2>
+<ul>
+<li>SPFなどの表示は、皮膚1cm²あたり<strong>2mg</strong>を塗った条件で測られた値です（日本化粧品工業会のSPF測定基準など）。量が半分なら、表示どおりの効果は期待しにくくなります。</li>
+<li>この計算では、体表面積1.70m²の人を基準に、顔0.8g（パール粒2個分・500円硬貨大が目安とされる量）、首・耳0.4g、両腕全体5.0g、両脚全体10.0g、体の前面・背面各5.0gという一般的な部位別の目安量を使い、身長・体重から求めた体表面積（Mosteller式）で比例換算しています。半袖から先・膝から下は、それぞれ腕・脚全体のおおよそ半分として扱っています。</li>
+<li>塗り直しは、汗・皮脂・摩擦で落ちるため<strong>2〜3時間ごと</strong>が一般的な目安です。泳いだりタオルで拭いたりしたあとは、時間にかかわらず塗り直してください。</li>
+<li>紫外線対策全般の一般情報は、環境省「<a href="https://www.env.go.jp/chemi/uv/uv_manual.html" rel="nofollow">紫外線環境保健マニュアル</a>」でも確認できます。</li>
+</ul>
+<p>※このツールは一般情報をもとにした目安計算で、医療上の判断ではありません。製品ごとの使用量・使い方の表示を優先してください。肌に異常を感じた場合は使用を中止し、皮膚科などの医療機関にご相談ください。帽子・日傘・衣服で覆うこともあわせて検討してください。</p>
+</section>
+
+<section>
+<h2><span class="no">03</span>商品を探す（PR）</h2>
+<p>必要量が分かると、容量と価格の比べ方が変わります。毎日顔と首に塗るなら、まず1本が何日もつかで見ると続けやすさが判断できます。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926961&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>Amazonで日焼け止めを探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926961&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy"></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://af.moshimo.com/af/c/click?a_id=5925530&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E6%97%A5%E7%84%BC%E3%81%91%E6%AD%A2%E3%82%81%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>楽天市場で日焼け止めを探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5925530&p_id=54&pc_id=54&pl_id=616" width="1" height="1" style="border:none;" loading="lazy"></p>
+</section>
+</div>
+
+<div class="memo"><p class="memo-label">あわせて読みたい</p>
+<p><a href="uv.html">日焼け止めの選び方｜SPFとPAの見方、使う場面別の目安</a><br>
+<a href="patch-test.html">パッチテストのやり方｜新しい化粧品を使う前に確認する手順</a></p></div>
+
+<section id="faq"><h2><span class="no">FAQ</span>よくある質問</h2>
+<h3>Q. 顔だけなら1回何gですか？</h3>
+<p>体格にもよりますが、目安は約0.8g（パール粒2個分）です。上の計算で「顔」だけを選ぶと、身長・体重に合わせた換算値が出ます。</p>
+<h3>Q. 入力した身長や体重は保存されますか？</h3>
+<p>されません。計算はブラウザ内のJavaScriptだけで行い、サーバーへの送信も保存もしていません。</p>
+</section>
+</main>
+<footer class="site-foot"><div class="foot-in">
+<p class="foot-logo">スキンケア入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">プライバシーポリシー・運営者情報</a><a href="policy.html">選定基準・編集ポリシー</a></nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
+<p class="foot-note">Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note">© 美容ラボ編集部</p>
+</div></footer>
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  function num(id,def){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:def;}
+  document.getElementById('calc').addEventListener('click',function(){
+    var h=num('height',160),w=num('weight',55),hours=num('hours',4),cap=num('capacity',50);
+    var interval=parseFloat(document.getElementById('interval').value)||2;
+    var base=0,checked=0;
+    document.querySelectorAll('.part').forEach(function(c){if(c.checked){base+=parseFloat(c.value);checked++;}});
+    var out=document.getElementById('result');
+    if(!checked){out.textContent='塗る部位を1つ以上選んでください。';return;}
+    var bsa=Math.sqrt(h*w/3600);
+    var per=base*bsa/1.70;
+    var times=Math.max(1,Math.ceil(hours/interval));
+    var total=per*times;
+    var days=cap/total;
+    out.innerHTML='体表面積の目安：約'+bsa.toFixed(2)+'m²<br>'
+      +'1回分の必要量：<strong>約'+per.toFixed(1)+'g</strong>（パール粒約'+(per/0.4).toFixed(1)+'個分）<br>'
+      +'塗る回数：外出'+hours+'時間で <strong>'+times+'回</strong>（最初＋'+interval+'時間ごとの塗り直し）<br>'
+      +'その日の合計：<strong>約'+total.toFixed(1)+'g</strong><br>'
+      +cap+'gの1本なら、同じ使い方で <strong>約'+days.toFixed(1)+'日分</strong> が目安です。<br>'
+      +'<small>※目安計算です。製品の表示と肌の状態を優先してください。</small>';
+  });
+})();
+</script>
+</body>
+</html>
